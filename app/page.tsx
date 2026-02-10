@@ -27,265 +27,265 @@ type Question = {
 const questions: Question[] = [
   {
     id: 1,
-    question: "Ce te energizează cel mai mult când te gândești la o zi de lucru?",
+    question: "Când scroll-ezi pe TikTok sau Instagram, ce te face să te oprești?",
     answers: [
       {
-        text: "Să creez ceva vizual - imagini, video-uri, grafica",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Video-uri cu editări interesante și efecte vizuale",
+        scores: { contentCreator: 2, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 1, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Să scriu texte care convinge și vând",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 1 }
+        text: "Povești care m-au făcut să simt ceva",
+        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Să analizez datele și să optimizez campanii",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
+        text: "Conținut care îmi arată cum să fac ceva util",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 2, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Să coordonez oameni și proiecte",
-        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 3 }
+        text: "Orice ce arată profesionist și consistent",
+        scores: { contentCreator: 1, socialMediaManager: 3, copywriter: 0, videoEditor: 1, mediaBuyer: 2, growthMarketer: 1, strategist: 2, accountManager: 2 }
       }
     ]
   },
   {
     id: 2,
-    question: "Cum reacționezi când vezi un cont de social media de succes?",
+    question: "La o petrecere, tu ești persoana care...",
     answers: [
       {
-        text: "Analizez ce conținut funcționează și de ce",
+        text: "Face poze și filmulețe faine pentru stories",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 1 }
+      },
+      {
+        text: "Povestește cele mai bune anecdote",
+        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 1, mediaBuyer: 0, growthMarketer: 1, strategist: 1, accountManager: 2 }
+      },
+      {
+        text: "Organizează totul și se asigură că merge smooth",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
+      },
+      {
+        text: "Vine cu idei creative de activități",
         scores: { contentCreator: 2, socialMediaManager: 2, copywriter: 1, videoEditor: 1, mediaBuyer: 1, growthMarketer: 2, strategist: 3, accountManager: 1 }
-      },
-      {
-        text: "Mă uit la estetic - culori, edit, compoziție",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
-      },
-      {
-        text: "Caut call-to-action și mesaj persuasiv",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 2, accountManager: 1 }
-      },
-      {
-        text: "Verific metricile - engagement, reach, conversii",
-        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
       }
     ]
   },
   {
     id: 3,
-    question: "În ce moment simți că 'intri în flow'?",
+    question: "Când ai un proiect de grup, ce rol îți vine natural?",
     answers: [
       {
-        text: "Când editez video-uri sau lucrez în Photoshop/Premiere",
-        scores: { contentCreator: 2, socialMediaManager: 0, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Fac prezentarea să arate wow - design, imagini, sliduri",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 2, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Când scriu caption-uri și copy care 'sună' perfect",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 1 }
+        text: "Scriu textele și mă asigur că mesajul e clar",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Când optimizez ads și văd CPM-ul scăzând",
-        scores: { contentCreator: 0, socialMediaManager: 0, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 0 }
+        text: "Îmi asum rolul de lider și coordonez pe toți",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
       },
       {
-        text: "Când îmi fac planul de conținut pentru luna viitoare",
-        scores: { contentCreator: 1, socialMediaManager: 3, copywriter: 1, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 2 }
+        text: "Vin cu strategia și planul de acțiune",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 3, accountManager: 2 }
       }
     ]
   },
   {
     id: 4,
-    question: "Ce tip de task te consumă cel mai mult (dar nu într-un mod plăcut)?",
+    question: "Ce aplicație ai deschisă cel mai des pe telefon?",
     answers: [
       {
-        text: "Editing repetitiv - același tip de video de 100 de ori",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 1, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 2, accountManager: 2 }
+        text: "Instagram, TikTok, Pinterest - pentru inspirație vizuală",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 2, mediaBuyer: 0, growthMarketer: 1, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Raportări și Excel-uri nesfârșite",
-        scores: { contentCreator: 3, socialMediaManager: 2, copywriter: 2, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 1, accountManager: 1 }
+        text: "Note-uri sau Notion - scriu idei și gânduri",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Brainstorming creativ fără structură clară",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 2 }
+        text: "WhatsApp, Messenger - coordonez cu oamenii",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 3 }
       },
       {
-        text: "Execuție tactică fără să văd big picture-ul",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 1, videoEditor: 1, mediaBuyer: 1, growthMarketer: 1, strategist: 0, accountManager: 0 }
+        text: "YouTube - învăț lucruri noi și mă documentez",
+        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 1, videoEditor: 1, mediaBuyer: 2, growthMarketer: 3, strategist: 2, accountManager: 0 }
       }
     ]
   },
   {
     id: 5,
-    question: "Când lucrezi la un proiect, ce te face să te simți cel mai valoros?",
+    question: "Cum îți place să petreci timpul liber?",
     answers: [
       {
-        text: "Când oamenii spun 'wow' la ceea ce am creat",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 2, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 1 }
+        text: "Fac poze, editez video-uri, experimentez cu aplicații creative",
+        scores: { contentCreator: 3, socialMediaManager: 0, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Când văd că textul meu a generat conversii",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 1, accountManager: 1 }
+        text: "Citesc, scriu în jurnal, inventez povești",
+        scores: { contentCreator: 1, socialMediaManager: 0, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 0, strategist: 2, accountManager: 0 }
       },
       {
-        text: "Când ROAS-ul crește și costurile scad",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
+        text: "Învăț skill-uri noi și urmăresc tutoriale",
+        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 1, videoEditor: 1, mediaBuyer: 2, growthMarketer: 3, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Când strategia mea e implementată cu succes",
-        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 2, strategist: 3, accountManager: 2 }
+        text: "Organizez evenimente sau ieșiri cu prietenii",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 3 }
       }
     ]
   },
   {
     id: 6,
-    question: "Cum preferi să lucrezi?",
+    question: "Ce te enervează cel mai tare?",
     answers: [
       {
-        text: "Singur, cu muzica în căști și Premiere deschis",
-        scores: { contentCreator: 2, socialMediaManager: 0, copywriter: 1, videoEditor: 3, mediaBuyer: 1, growthMarketer: 1, strategist: 0, accountManager: 0 }
+        text: "Când lucrurile arată urât sau dezorganizat",
+        scores: { contentCreator: 3, socialMediaManager: 2, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Cu feedback constant de la echipă și client",
-        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
+        text: "Când oamenii nu comunică clar ce vor",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 2, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
       },
       {
-        text: "Dau startul, apoi las sistemele să meargă",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
+        text: "Când văd oportunități pierdute sau ineficiență",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Într-un mix - câteva ore focus, apoi colaborare",
-        scores: { contentCreator: 1, socialMediaManager: 2, copywriter: 2, videoEditor: 1, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 2 }
+        text: "Când nu văd sensul mai mare al lucrurilor",
+        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 2, videoEditor: 1, mediaBuyer: 1, growthMarketer: 2, strategist: 3, accountManager: 1 }
       }
     ]
   },
   {
     id: 7,
-    question: "Ce te stresează cel mai tare într-un job?",
+    question: "Când primești un feedback negativ, prima ta reacție e...",
     answers: [
       {
-        text: "Lipsa de autonomie creativă",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 3, accountManager: 2 }
+        text: "Mă uit critic la ce am făcut și cum pot îmbunătăți vizualul",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 1, videoEditor: 3, mediaBuyer: 0, growthMarketer: 1, strategist: 1, accountManager: 0 }
       },
       {
-        text: "Să fiu blocat în pixeli fără să știu impactul",
-        scores: { contentCreator: 1, socialMediaManager: 2, copywriter: 1, videoEditor: 1, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Întreb ce anume nu a rezonat în mesaj",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 2 }
       },
       {
-        text: "Task-uri manuale care se pot automatiza",
-        scores: { contentCreator: 2, socialMediaManager: 1, copywriter: 2, videoEditor: 2, mediaBuyer: 0, growthMarketer: 0, strategist: 1, accountManager: 1 }
+        text: "Vreau să înțeleg ce funcționează și ce nu, ca să optimizez",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Lipsa de claritate în responsabilități",
-        scores: { contentCreator: 1, socialMediaManager: 0, copywriter: 1, videoEditor: 1, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 0 }
+        text: "Mă asigur că toată lumea e pe aceeași pagină pe viitor",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 3 }
       }
     ]
   },
   {
     id: 8,
-    question: "Ce skill ai vrea să dezvolți în următoarele 6 luni?",
+    question: "Dacă ar trebui să înveți ceva nou mâine, ai alege...",
     answers: [
       {
-        text: "Motion design sau 3D",
-        scores: { contentCreator: 3, socialMediaManager: 0, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Cum să editez video-uri sau să folosesc Photoshop",
+        scores: { contentCreator: 2, socialMediaManager: 0, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 1, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Copywriting persuasiv și storytelling",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 1 }
+        text: "Cum să scriu texte care convinge oamenii",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Media buying avansat (Meta, Google, TikTok)",
+        text: "Cum funcționează publicitatea online și cum să fac reclame",
         scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Management de echipă și client relations",
-        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 3 }
+        text: "Cum să organizez proiecte și să lucrez cu oamenii",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
       }
     ]
   },
   {
     id: 9,
-    question: "Când te uiți la un anunț pe Facebook/Instagram, ce observi primul?",
+    question: "Când vezi o reclamă pe Instagram, ce îți atrage atenția?",
     answers: [
       {
-        text: "Hook-ul vizual - prima secundă de video sau imaginea",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 1, videoEditor: 3, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 0 }
+        text: "Cum arată - culorile, imaginile, video-ul",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 1, growthMarketer: 1, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Prima propoziție de copy",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 1 }
+        text: "Ce spune - mesajul și cum e scris",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 1 }
       },
       {
-        text: "CTA-ul și oferta",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 2, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
+        text: "Dacă oferta e bună și mă face să dau click",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 1, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Targeting-ul (cui i se arată și de ce)",
-        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 0, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 3, accountManager: 2 }
+        text: "Cum se potrivește cu brandul și cui i se adresează",
+        scores: { contentCreator: 1, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 2, strategist: 3, accountManager: 2 }
       }
     ]
   },
   {
     id: 10,
-    question: "Dacă ai câștiga un proiect mare, ce rol ai alege instinctiv?",
+    question: "Într-o zi perfectă de lucru, tu...",
     answers: [
       {
-        text: "Să produc tot conținutul - filmări, poze, grafica",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 2, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Creezi conținut - faci poze, editezi, designuiești",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Să scriu toate mesajele și să dau 'vocea' brandului",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 0, strategist: 1, accountManager: 1 }
+        text: "Scrii texte și mesaje pentru diferite platforme",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Să rulez ads și să scal campanii profitabile",
-        scores: { contentCreator: 0, socialMediaManager: 0, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 0 }
+        text: "Analizezi rezultate și testezi ce funcționează mai bine",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 0 }
       },
       {
-        text: "Să coordonez totul și să fiu punctul de contact",
-        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 3 }
+        text: "Coordonezi cu echipa și te asiguri că totul merge bine",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
       }
     ]
   },
   {
     id: 11,
-    question: "Ce te face să te simți 'împlinit' la final de săptămână?",
+    question: "Ce feedback îți place cel mai mult să primești?",
     answers: [
       {
-        text: "Am creat piese de conținut de care sunt mândru",
-        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 2, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 1 }
+        text: "Wow, arată super! E foarte frumos făcut!",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 1, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 1 }
       },
       {
-        text: "Am scris texte care au generat rezultate",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 2, growthMarketer: 2, strategist: 1, accountManager: 1 }
+        text: "M-a convins complet, știi să spui lucrurile perfect",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 1 }
       },
       {
-        text: "Am îmbunătățit KPI-urile față de săptămâna trecută",
-        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
+        text: "Am avut rezultate concrete, am crescut vânzările",
+        scores: { contentCreator: 0, socialMediaManager: 2, copywriter: 1, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 2, accountManager: 1 }
       },
       {
-        text: "Proiectele merg conform planului și clienții sunt fericiți",
+        text: "Totul a fost organizat perfect, comunicare excelentă",
         scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 2, accountManager: 3 }
       }
     ]
   },
   {
     id: 12,
-    question: "Într-o echipă de social media, tu ai fi cel care...",
+    question: "Dacă ai avea propriul cont de social media de business, ce rol ai alege?",
     answers: [
       {
-        text: "Stă cu camera și laptop-ul și produce assets",
-        scores: { contentCreator: 3, socialMediaManager: 0, copywriter: 0, videoEditor: 3, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
+        text: "Să creez tot conținutul vizual - poze, video-uri, grafica",
+        scores: { contentCreator: 3, socialMediaManager: 1, copywriter: 0, videoEditor: 2, mediaBuyer: 0, growthMarketer: 0, strategist: 0, accountManager: 0 }
       },
       {
-        text: "Scrie mesajele și captionurile",
-        scores: { contentCreator: 1, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 1, growthMarketer: 1, strategist: 1, accountManager: 1 }
+        text: "Să scriu toate caption-urile și să comunic cu audiența",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 3, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 1, accountManager: 2 }
       },
       {
-        text: "Gestionează budgetele și ads-urile",
-        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 1 }
+        text: "Să promovez cu reclame și să cresc rapid contul",
+        scores: { contentCreator: 0, socialMediaManager: 1, copywriter: 0, videoEditor: 0, mediaBuyer: 3, growthMarketer: 3, strategist: 1, accountManager: 0 }
       },
       {
-        text: "Coordonează și se asigură că totul e la timp",
-        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 0, videoEditor: 0, mediaBuyer: 0, growthMarketer: 1, strategist: 2, accountManager: 3 }
+        text: "Să planific strategia și să gestionez totul",
+        scores: { contentCreator: 0, socialMediaManager: 3, copywriter: 1, videoEditor: 0, mediaBuyer: 1, growthMarketer: 2, strategist: 2, accountManager: 2 }
       }
     ]
   }
